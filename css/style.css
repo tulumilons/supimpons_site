@@ -727,6 +727,39 @@ a {
   color: var(--brand-orange-light);
 }
 
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm, 8px);
+  background: var(--bg-surface, #16181d);
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
+  color: var(--text-muted, #9ca3af);
+  transition: all 0.2s ease;
+}
+
+.social-link:hover {
+  color: var(--brand-orange-light, #ff8f33);
+  border-color: var(--border-orange, rgba(255, 111, 0, 0.45));
+  background: rgba(255, 111, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.social-link svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
 /* --------------------------------------------------------------------------
    Responsive Rules
    -------------------------------------------------------------------------- */
